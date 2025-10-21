@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <p id="error"></p>
+        <script>
+            try {
+                addalert("hello user");
+
+            }
+            catch(err){
+                document.getElementById("error").innerHTML=err.message;
+            }
+        </script>
+    </body>
+</html>
